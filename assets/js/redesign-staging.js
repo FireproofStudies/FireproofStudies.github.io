@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     Studies: [['Browse all studies', '/studies/'], ['Bible Passage Studies', '/studies/bible-passage-studies/'], ['Resource Clusters', '/studies/resource-clusters/'], ['Articles', '/studies/articles/'], ['Topics and Glossary', '/topics-glossary/']],
     Books: [['Browse all books', '/books/'], ['Free ebook library', '/books/#free-ebooks-heading'], ['Commentaries', '/commentaries'], ['The Where To trilogy', '/trilogy'], ['Children and Families', '/books/children-and-families/']],
     Fiction: [['Fiction Library', '/fiction/'], ['Daughter of Jezebel', '/daughter-of-jezebel']],
+    Reader: [['The Christian Reader', '/christian-reader/'], ['The Novelist as Moral Sovereign', '/christian-reader/the-novelist-as-moral-sovereign/']],
     Teaching: [['Teaching Library', '/teaching/'], ['Adult courses', '/teaching/#courses'], ['Youth studies', '/teaching/youth/found/'], ['Children and families', '/books/children-and-families/']],
     About: [['About Fireproof Studies', '/about/'], ['How to use the library', '/how-to-use.html'], ['Contact', '/contact.html']]
   };
