@@ -36,12 +36,6 @@
     "type": "Fiction"
   },
   {
-    "title": "About | Fireproof Studies",
-    "description": "Learn about Fireproof Studies, a Baptist, biblical, premillennial, pretribulational, dispensational, and provisionist theological resource project created…",
-    "url": "https://fireproofcommentaries.org/about",
-    "type": "Studies"
-  },
-  {
     "title": "Articles & Essays | Fireproof Studies",
     "description": "Long-form biblical articles and essays from Fireproof Studies exploring Scripture, theology, biblical words, church life, and theological clarity…",
     "url": "https://fireproofcommentaries.org/blog",
@@ -1303,7 +1297,7 @@
   },
   {
     "title": "What Does “Who Will Have All Men to Be Saved” Mean in 1 Timothy 2:4? | Fireproof Studies",
-    "description": "/saved/1-timothy-2-1-7/",
+    "description": "What does Paul mean when he says God “will have all men to be saved”? Follow his argument from prayer for all people to the one Mediator, Jesus Christ, who gave Himself a ransom for all.",
     "url": "https://fireproofcommentaries.org/saved/1-timothy-2-1-7/",
     "type": "Studies"
   },
@@ -1524,8 +1518,8 @@
     "type": "Studies"
   },
   {
-    "title": "What Does “Not to Destroy but to Save” Mean in Luke 9:56? | Fireproof Studies",
-    "description": "/saved/luke-9-51-56/",
+    "title": "Why Jesus Rebuked James and John | Luke 9:56",
+    "description": "James and John wanted to call down fire on a Samaritan village. Jesus rebuked them and went on to another village.",
     "url": "https://fireproofcommentaries.org/saved/luke-9-51-56/",
     "type": "Studies"
   },
@@ -1956,8 +1950,8 @@
     "type": "Studies"
   },
   {
-    "title": "Election Fraud by James J. Burke | Free Digital Editions and Paperback",
-    "description": "Download Election Fraud free in PDF or EPUB, or order the paperback from Amazon: James J. Burke",
+    "title": "Election Fraud | A Baptist Critique of Calvinism",
+    "description": "What does it mean to be chosen in Christ? A Baptist study of grace, faith, and election in Christ. Read the complete book free in PDF and EPUB.",
     "url": "https://fireproofcommentaries.org/election-fraud",
     "type": "Books"
   },
@@ -1998,12 +1992,6 @@
     "type": "Books"
   },
   {
-    "title": "Election Fraud | Fireproof Studies",
-    "description": "Bible-centered studies, books, and teaching resources from Fireproof Studies.",
-    "url": "https://fireproofcommentaries.org/books/election-fraud/",
-    "type": "Books"
-  },
-  {
     "title": "Children and Families | Fireproof Studies",
     "description": "Bible-centered studies, books, and teaching resources from Fireproof Studies.",
     "url": "https://fireproofcommentaries.org/books/children-and-families/",
@@ -2028,8 +2016,8 @@
     "type": "Studies"
   },
   {
-    "title": "About Fireproof Studies",
-    "description": "Bible-centered studies, books, and teaching resources from Fireproof Studies.",
+    "title": "About | Fireproof Studies",
+    "description": "Fireproof Studies is James J. Burke’s biblical and theological library for church members, pastors, and teachers. Learn what guides its work.",
     "url": "https://fireproofcommentaries.org/about/",
     "type": "Studies"
   },
@@ -2068,5 +2056,11 @@
     "description": "Free 13-week Genesis curriculum for ages 8–12, with teenage captains, three books, visuals and games. Pilot edition.",
     "url": "https://fireproofcommentaries.org/teaching/children/sailors-club/",
     "type": "Teaching"
+  },
+  {
+    "title": "If God Preserved His Word, Why Are Some Readings Still Disputed?",
+    "description": "A study of the biblical basis for preservation, the textual evidence about Jehoiachin’s age, and our confidence in God’s enduring Word. An answer to verbal plenary preservation (VPP) questions about Scripture and textual variants.",
+    "url": "https://fireproofcommentaries.org/studies/articles/if-god-preserved-his-word/",
+    "type": "Studies"
   }
 ]
