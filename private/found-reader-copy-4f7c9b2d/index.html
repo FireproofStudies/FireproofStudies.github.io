@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <title>FOUND — Advance Reader Copy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #23211e;
+      --muted: #686158;
+      --paper: #f7f3eb;
+      --panel: #fffdf8;
+      --rule: #c9bea9;
+      --accent: #5b4030;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    main {
+      width: min(1080px, calc(100% - 2rem));
+      margin: 3rem auto;
+    }
+    .reader-card {
+      padding: clamp(1.5rem, 4vw, 3.5rem);
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      box-shadow: 0 12px 35px rgb(58 45 32 / 10%);
+    }
+    .eyebrow {
+      margin: 0 0 .6rem;
+      color: var(--accent);
+      font: 700 .78rem/1.2 Arial, sans-serif;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.3rem, 7vw, 5rem);
+      line-height: 1;
+      letter-spacing: .04em;
+    }
+    .subtitle {
+      margin: .55rem 0 1.5rem;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.3rem);
+      font-style: italic;
+    }
+    .notice {
+      max-width: 46rem;
+      padding: 1rem 1.15rem;
+      background: #f2ece1;
+      border-left: 4px solid var(--accent);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .button {
+      display: inline-block;
+      padding: .75rem 1rem;
+      color: #fff;
+      background: var(--accent);
+      border: 1px solid var(--accent);
+      text-decoration: none;
+      font: 700 .92rem/1.2 Arial, sans-serif;
+    }
+    .button.secondary {
+      color: var(--accent);
+      background: transparent;
+    }
+    .pdf-frame {
+      width: 100%;
+      height: min(78vh, 900px);
+      min-height: 520px;
+      border: 1px solid var(--rule);
+      background: #ddd;
+    }
+    .fallback {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    @media (max-width: 600px) {
+      main { width: min(100% - 1rem, 1080px); margin: .5rem auto; }
+      .reader-card { padding: 1.25rem; }
+      .pdf-frame { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="reader-card">
+      <p class="eyebrow">Private advance reader copy</p>
+      <h1>FOUND</h1>
+      <p class="subtitle">Life With God in a World Without Him</p>
+
+      <div class="notice">
+        <strong>For invited test readers only.</strong><br>
+        This manuscript is an unpublished advance copy. Please do not share or redistribute this page or its direct link.
+      </div>
+
+      <div class="actions">
+        <a class="button" href="FOUND-Advance-Reader-Copy.pdf" target="_blank" rel="noopener">Open the manuscript</a>
+        <a class="button secondary" href="FOUND-Advance-Reader-Copy.pdf" download>Download PDF</a>
+      </div>
+
+      <iframe class="pdf-frame" src="FOUND-Advance-Reader-Copy.pdf#view=FitH" title="FOUND advance reader manuscript"></iframe>
+      <p class="fallback">If the preview does not appear on your device, use “Open the manuscript” above.</p>
+    </article>
+  </main>
+</body>
+</html>
