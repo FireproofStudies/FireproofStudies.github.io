@@ -6,6 +6,13 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
   <meta name="referrer" content="no-referrer">
   <title>FOUND — Advance Reader Copy</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E9THWFSWS0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-E9THWFSWS0');
+  </script>
   <style>
     :root {
       color-scheme: light;
@@ -110,8 +117,8 @@
       </div>
 
       <div class="actions">
-        <a class="button" href="FOUND-Advance-Reader-Copy.pdf" target="_blank" rel="noopener">Open the manuscript</a>
-        <a class="button secondary" href="FOUND-Advance-Reader-Copy.pdf" download>Download PDF</a>
+        <a class="button" href="FOUND-Advance-Reader-Copy.pdf" target="_blank" rel="noopener" onclick="gtag('event', 'found_manuscript_open', {'link_text': 'Open the manuscript'});">Open the manuscript</a>
+        <a class="button secondary" href="FOUND-Advance-Reader-Copy.pdf" download onclick="gtag('event', 'found_manuscript_download', {'link_text': 'Download PDF'});">Download PDF</a>
       </div>
 
       <iframe class="pdf-frame" src="FOUND-Advance-Reader-Copy.pdf#view=FitH" title="FOUND advance reader manuscript"></iframe>
